@@ -3636,5 +3636,229 @@
     "tipo": "multiple",
     "dificuldade": "fácil",
     "resposta": ["Sol"]
+  },
+  {
+    "id": 381,
+    "pergunta": "Qual jogo ganhou o Game Of The Year (GOTY) de 2016?",
+    "categoria": "Entretenimento: Video Games",
+    "tipo": "multiple",
+    "dificuldade": "fácil",
+    "resposta": ["Overwatch"]
+  },
+  {
+    "id": 382,
+    "pergunta": "O cachorro Scooby-Doo pertence a qual raça?",
+    "categoria": "Entretenimento: Televisão",
+    "tipo": "multiple",
+    "dificuldade": "médio",
+    "resposta": ["Dogue Alemão", "Dinamarquês"]
+  },
+  {
+    "id": 383,
+    "pergunta": "Qual jogo de tabuleiro é o mais antigo da história?",
+    "categoria": "Entretenimento: Board Games", 
+    "tipo": "multiple",
+    "dificuldade": "difícil",
+    "resposta": ["Senet"]
+  },
+  {
+    "id": 384,
+    "pergunta": "Qual é o único número primo que também é par?",
+    "categoria": "Ciência: Matemática", 
+    "tipo": "multiple",
+    "dificuldade": "fácil",
+    "resposta": ["2", "Dois"]
+  },
+  {
+    "id": 385,
+    "pergunta": "Quantos lados tem um decágono regular?",
+    "categoria": "Ciência: Matemática", 
+    "tipo": "multiple",
+    "dificuldade": "fácil",
+    "resposta": ["10", "dez"]
+  },
+  {
+    "id": 386,
+    "pergunta": "Quanto é 15% de 200?",
+    "categoria": "Ciência: Matemática", 
+    "tipo": "multiple",
+    "dificuldade": "fácil",
+    "resposta": ["30", "trinta"]
+  },
+  {
+    "id": 387,
+    "pergunta": "Qual é a soma dos ângulos internos de um triângulo?",
+    "categoria": "Ciência: Matemática", 
+    "tipo": "multiple",
+    "dificuldade": "médio",
+    "resposta": ["180", "180 graus"]
+  },
+  {
+    "id": 388,
+    "pergunta": "Se um cubo tem aresta de 4 cm, qual é o seu volume em centímetros cúbicos?",
+    "categoria": "Ciência: Matemática", 
+    "tipo": "multiple",
+    "dificuldade": "médio",
+    "resposta": ["64", "64cm"]
+  },
+  {
+    "id": 389,
+    "pergunta": "Qual é o valor de 5! (fatorial de 5)?",
+    "categoria": "Ciência: Matemática", 
+    "tipo": "multiple",
+    "dificuldade": "difícil",
+    "resposta": ["120"]
+  },
+  {
+    "id": 390,
+    "pergunta": "Na sequência de Fibonacci (1, 1, 2, 3, 5, ...), qual é o oitavo termo?",
+    "categoria": "Ciência: Matemática", 
+    "tipo": "multiple",
+    "dificuldade": "difícil",
+    "resposta": ["21"]
+  },
+  {
+    "id": 391,
+    "pergunta": "No xadrez, qual é a única peça que pode pular sobre as outras peças no tabuleiro?",
+    "categoria": "Entretenimento: Board Games", 
+    "tipo": "multiple",
+    "dificuldade": "fácil",
+    "resposta": ["Cavalo"]
+  },
+  {
+    "id": 392,
+    "pergunta": "Em \"Catan\", qual recurso é produzido pelos hexágonos de floresta?",
+    "categoria": "Entretenimento: Board Games", 
+    "tipo": "multiple",
+    "dificuldade": "médio",
+    "resposta": ["Madeira"]
+  },
+  {
+    "id": 393,
+    "pergunta": "Qual tipo de tela utiliza pixels que emitem sua própria luz sem precisar de iluminação traseira separada?",
+    "categoria": "Ciência: Gadgets", 
+    "tipo": "multiple",
+    "dificuldade": "médio",
+    "resposta": ["OLED"]
+  },
+  {
+    "id": 394,
+    "pergunta": "Qual padrão de comunicação sem fio de curtíssimo alcance é usado para pagamentos por aproximação em celulares e cartões?",
+    "categoria": "Ciência: Gadgets", 
+    "tipo": "multiple",
+    "dificuldade": "fácil",
+    "resposta": ["NFC"]
+  },
+  {
+    "id": 395,
+    "pergunta": "Qual é o sistema de governo em que o chefe de Estado é um monarca, geralmente hereditário?",
+    "categoria": "Política", 
+    "tipo": "multiple",
+    "dificuldade": "fácil",
+    "resposta": ["Monarquia"]
+  },
+  {
+    "id": 396,
+    "pergunta": "Qual órgão das Nações Unidas tem a responsabilidade principal de manter a paz e a segurança internacionais e conta com cinco membros permanentes com poder de veto?",
+    "categoria": "Política", 
+    "tipo": "multiple",
+    "dificuldade": "médio",
+    "resposta": ["Conselho de Segurança", "Conselho de Segurança da ONU"]
+  },
+  {
+    "id": 397,
+    "pergunta": "Em qual ano entrou em vigor o Tratado de Maastricht, que formalizou a criação da União Europeia?",
+    "categoria": "Política", 
+    "tipo": "multiple",
+    "dificuldade": "difícil",
+    "resposta": ["1993"]
+  },
+  {
+    "id": 398,
+    "pergunta": "Qual é o nome verdadeiro de Clark Kent, o Superman?",
+    "categoria": "Entretenimento: Comics", 
+    "tipo": "multiple",
+    "dificuldade": "fácil",
+    "resposta": ["Kal-El", "Kal El"]
+  },
+  {
+    "id": 399,
+    "pergunta": "Em \"Watchmen\", qual personagem azul e quase onipotente era originalmente o físico Jon Osterman?",
+    "categoria": "Entretenimento: Comics", 
+    "tipo": "multiple",
+    "dificuldade": "médio",
+    "resposta": ["Doutor Manhattan", "Dr. Manhattan"]
+  },
+  {
+    "id": 400,
+    "pergunta": "Em \"Sandman\", de Neil Gaiman, qual é o nome do reino governado por Morpheus?",
+    "categoria": "Entretenimento: Comics", 
+    "tipo": "multiple",
+    "dificuldade": "difícil",
+    "resposta": ["Sonhar", "O Sonhar"]
+  },
+  {
+    "id": 401,
+    "pergunta": "Quem pintou a famosa obra \"Mona Lisa\"",
+    "categoria": "Arte", 
+    "tipo": "multiple",
+    "dificuldade": "fácil",
+    "resposta": ["Leonardo Da Vinci", "Da Vinci"]
+  },
+  {
+    "id": 402,
+    "pergunta": "Qual movimento artístico do século XX é marcado por formas geométricas e múltiplos pontos de vista simultâneos, tendo Pablo Picasso e Georges Braque como principais nomes?",
+    "categoria": "Arte", 
+    "tipo": "multiple",
+    "dificuldade": "médio",
+    "resposta": ["Cubismo"]
+  },
+  {
+    "id": 403,
+    "pergunta": "Qual escultor italiano do Renascimento criou a estátua de mármore \"Davi\", esculpida a partir de um único bloco rejeitado por outros artistas?",
+    "categoria": "Arte", 
+    "tipo": "multiple",
+    "dificuldade": "difícil",
+    "resposta": ["Michelangelo", "Michelangelo Buonarroti", "Buonarroti"]
+  },
+  {
+    "id": 404,
+    "pergunta": "Em qual continente fica o Egito?",
+    "categoria": "Cultura geral", 
+    "tipo": "multiple",
+    "dificuldade": "fácil",
+    "resposta": ["África", "Africa"]
+  },
+  {
+    "id": 405,
+    "pergunta": "Qual é o símbolo químico do ouro na tabela periódica?",
+    "categoria": "Cultura geral", 
+    "tipo": "multiple",
+    "dificuldade": "fácil",
+    "resposta": ["Au"]
+  },
+  {
+    "id": 406,
+    "pergunta": "O que significa a sigla \"ISBN\" usada principalmente em livros?",
+    "categoria": "Cultura geral", 
+    "tipo": "multiple",
+    "dificuldade": "difícil",
+    "resposta": ["International Standard Book Number (Número Padrão Internacional de Livro)", "Número Padrão Internacional de Livro"]
+  },
+  {
+    "id": 407,
+    "pergunta": "Qual é a sigla internacional usada para identificar aeroportos no mundo todo, composta por três letras?",
+    "categoria": "Cultura geral", 
+    "tipo": "multiple",
+    "dificuldade": "médio",
+    "resposta": ["IATA"]
+  },
+  {
+    "id": 408,
+    "pergunta": "Qual artista pintou o teto da Capela Sistina, no Vaticano?",
+    "categoria": "Arte", 
+    "tipo": "multiple",
+    "dificuldade": "médio",
+    "resposta": ["Michelangelo", "Michelangelo Buonarroti", "Buonarroti"]
   }
 ]
